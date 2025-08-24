@@ -1,0 +1,28 @@
+THIRD‑PARTY ASSETS (downloaded by tools/fetch-assets.mjs)
+
+Characters (player & enemies):
+- “Brawler Asset Character 'Ranger' SMS” — Chasersgaming — CC0 — OpenGameArt
+  URL: https://opengameart.org/content/brawler-asset-character-ranger-sms
+- “Brawler Asset Character 'Renegade' SMS” — Chasersgaming — CC0 — OpenGameArt
+  URL: https://opengameart.org/content/brawler-asset-character-renegade-sms
+- “Brawler Asset Character 'Soldier' NES” — Chasersgaming — CC0 — OpenGameArt
+  URL: https://opengameart.org/content/brawler-asset-character-soldier-nes
+
+Parallax background:
+- “Parallax City - Night (4 Colors)” — FisherG — CC0 — OpenGameArt
+  URL: https://opengameart.org/content/parallax-city-night-4-colors
+
+Tiles/props (streets & misc):
+- “Top‑down Shooter” — Kenney — CC0
+  URL: https://kenney.nl/assets/top-down-shooter (also mirrored on OpenGameArt)
+
+Sound effects:
+- “Impact Sounds” — Kenney — CC0
+  URL: https://kenney.nl/assets/impact-sounds
+
+Music (loop):
+- “Bit Bit Loop” — Kevin MacLeod — CC0 — FreePD.com
+  Direct: https://freepd.com/music/Bit%20Bit%20Loop.mp3
+  Library info: https://freepd.com/
+
+All trademarks © their respective owners. If you use different assets, update this file.
